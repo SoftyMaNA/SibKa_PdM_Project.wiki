@@ -24,4 +24,4 @@
 *   [Исходный код проекта](https://github.com/SoftlyMaNA/SibKa_PdM_Project)
 *   [Макет интерфейса в Figma](https://www.figma.com/example)
 
-<img width="2000" height="1333" alt="img_1700755166" src="https://github.com/user-attachments/assets/0faff5a6-67a6-4534-8b3a-1e7d1cf177bb" />
+<img width="750" height="450" alt="Africa-Exclusive-afrique-gabon-industrie-extractive-zinc" src="https://github.com/user-attachments/assets/89479725-d457-46a1-964b-47052db430d4" />
