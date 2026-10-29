@@ -22,6 +22,11 @@
 ## Ссылки
 
 *   [Исходный код проекта](https://github.com/SoftlyMaNA/SibKa_PdM_Project)
-*   [Макет интерфейса в Figma](https://www.figma.com/example)
+*   [Макет интерфейса в Figma](https://www.figma.com/design/wIpghANcxbR9EnrTGasLC2)
 
 <img width="750" height="450" alt="Africa-Exclusive-afrique-gabon-industrie-extractive-zinc" src="https://github.com/user-attachments/assets/89479725-d457-46a1-964b-47052db430d4" />
+
+
+## Проектирование интерфейса
+
+[Лабораторная 6 – Макеты Figma](https://github.com/SoftyMaNA/SibKa_PdM_Project/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-6-%E2%80%93-%D0%9C%D0%B0%D0%BA%D0%B5%D1%82%D1%8B-Figma)
