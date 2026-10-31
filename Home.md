@@ -21,7 +21,7 @@
 
 ## Ссылки
 
-*   [Исходный код проекта](https://github.com/SoftlyMaNA/SibKa_PdM_Project)
+*   [Исходный код проекта](https://github.com/SoftyMaNA/SibKa_PdM_Project)
 *   [Макет интерфейса в Figma](https://www.figma.com/design/wIpghANcxbR9EnrTGasLC2)
 
 <img width="750" height="450" alt="Africa-Exclusive-afrique-gabon-industrie-extractive-zinc" src="https://github.com/user-attachments/assets/89479725-d457-46a1-964b-47052db430d4" />
@@ -42,6 +42,6 @@
 
 Результат: обзор парка, карточка техники, диагностика узла, создание и поиск ремонтной заявки, сохранение в MariaDB и история триггера.
 
-[Автоматические тесты GitHub Actions](https://github.com/SoftyMaNA/SibKa_PdM_Project/actions/runs/41040077977): 104 модульные проверки, 2 интеграционных теста и браузерный сценарий пройдены.
+[Автоматические тесты GitHub Actions](https://github.com/SoftyMaNA/SibKa_PdM_Project/actions/runs/41166714015): 104 модульные проверки, 2 интеграционных теста и браузерный сценарий пройдены.
 
 Материалы базы данных, UML и прототип объединены с main через PR №3, №4 и №5.
